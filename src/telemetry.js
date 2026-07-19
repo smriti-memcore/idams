@@ -1,4 +1,4 @@
-// Telemetry simulation logic for StellarNet
+// Telemetry simulation logic for IDAMS
 
 export class TelemetrySystem {
   constructor() {

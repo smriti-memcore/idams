@@ -1,8 +1,8 @@
-# StellarNet: The Autonomous Interstellar & Ocean Data Center Orchestrator
+# IDAMS: The Interstellar Datacenter Management System
 
-StellarNet is a real-time management dashboard and simulation system built for the **Stanford x DeepMind Hackathon (July 2026)**. It models and automates the operation of off-grid, off-planet, and deep-sea data centers.
+IDAMS (Interstellar Datacenter Management System) is a real-time management dashboard and simulation system built for the **Stanford x DeepMind Hackathon (July 2026)**. It models and automates the operation of off-grid, off-planet, and deep-sea data centers.
 
-As Earth faces power grids and cooling limits, data centers are moving to orbit (infinite solar power) and the deep ocean (infinite hydrostatic cooling). **StellarNet** represents the intelligent software orchestration and self-healing plane managing this distributed compute fabric.
+As Earth faces power grids and cooling limits, data centers are moving to orbit (infinite solar power) and the deep ocean (infinite hydrostatic cooling). **IDAMS** represents the intelligent software orchestration and self-healing plane managing this distributed compute fabric.
 
 ---
 
@@ -83,7 +83,7 @@ Make sure you have Node.js installed on your machine.
 
 ## ⚙️ Configuring the AI Operator
 
-StellarNet supports two running modes:
+IDAMS supports two running modes:
 1.  **Local Mock Mode (Default)**: If no API key is supplied, the dashboard will run offline using built-in, deterministic rule-based operators. You can test all visual animation loops immediately.
 2.  **Live Gemini 3.5 Flash Mode**:
     *   Click the **Configure AI Operator** button in the header.

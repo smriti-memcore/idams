@@ -1,4 +1,4 @@
-// Gemini & Ollama Operator API connector for StellarNet
+// Gemini & Ollama Operator API connector for IDAMS
 
 export class GeminiOperator {
   constructor() {
@@ -38,7 +38,7 @@ export class GeminiOperator {
       return this.getMockMigrationPlan(telemetryState, anomalyEvent);
     }
 
-    const systemPrompt = `You are the StellarNet Autonomous Network Operator (AI-ANO), a specialized deep-tech routing and hardware repair AI.
+    const systemPrompt = `You are the IDAMS Autonomous Network Operator (AI-ANO), a specialized deep-tech routing and hardware repair AI.
 Your job is to analyze the real-time status of data centers distributed across Earth's deep oceans and the solar system (LEO orbit, Lunar L1, Mars gateway).
 You must analyze any active anomalies (which degrade node metrics and cause physical component damage) and recommend:
 1. Workload Migrations: Temporary offloading of operations to guarantee stability.
@@ -142,7 +142,7 @@ Format your response exactly matching the requested JSON schema.`;
   }
 
   async generateOllamaPlan(telemetryState, anomalyEvent) {
-    const systemPrompt = `You are the StellarNet Autonomous Network Operator (AI-ANO), a specialized deep-tech routing and hardware repair AI.
+    const systemPrompt = `You are the IDAMS Autonomous Network Operator (AI-ANO), a specialized deep-tech routing and hardware repair AI.
 Analyze the current solar/oceanic network health and anomalies. Select workload migrations and print cued hardware repairs.
 Respond strictly in raw, valid JSON matching the following schema. Do NOT wrap it in markdown code blocks or add explanatory text.
 
