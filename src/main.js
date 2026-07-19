@@ -50,6 +50,11 @@ const settingsModal = document.getElementById("settings-modal");
 const openSettingsBtn = document.getElementById("open-settings-btn");
 const closeSettingsBtn = document.getElementById("close-settings-btn");
 const modalCancelBtn = document.getElementById("modal-cancel-btn");
+
+// About Modal Elements
+const aboutModal = document.getElementById("about-modal");
+const openAboutBtn = document.getElementById("open-about-btn");
+const closeAboutBtn = document.getElementById("close-about-btn");
 const modalSaveBtn = document.getElementById("modal-save-btn");
 const geminiKeyInput = document.getElementById("gemini-key-input");
 const operatorTypeSelect = document.getElementById("operator-type-select");
@@ -806,6 +811,21 @@ function initEventListeners() {
   openSettingsBtn.addEventListener("click", () => toggleModal(true));
   closeSettingsBtn.addEventListener("click", () => toggleModal(false));
   modalCancelBtn.addEventListener("click", () => toggleModal(false));
+
+  // About Modal Buttons
+  if (openAboutBtn && closeAboutBtn && aboutModal) {
+    openAboutBtn.addEventListener("click", () => {
+      aboutModal.style.display = "flex";
+    });
+    closeAboutBtn.addEventListener("click", () => {
+      aboutModal.style.display = "none";
+    });
+    aboutModal.addEventListener("click", (e) => {
+      if (e.target === aboutModal) {
+        aboutModal.style.display = "none";
+      }
+    });
+  }
   
   // Select Type change listener
   operatorTypeSelect.addEventListener("change", (e) => {

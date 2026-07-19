@@ -29,7 +29,15 @@
         </div>
       </div>
       
-      <div class="action-buttons">
+      <div class="action-buttons" style="display: flex; gap: 8px;">
+        <button class="btn btn-secondary" id="open-about-btn" style="display: flex; align-items: center; gap: 6px;">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"/>
+            <line x1="12" y1="16" x2="12" y2="12"/>
+            <line x1="12" y1="8" x2="12.01" y2="8"/>
+          </svg>
+          About IDAMS
+        </button>
         <button class="btn btn-primary" id="open-settings-btn">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/>
@@ -286,6 +294,53 @@
         <div class="modal-actions">
           <button class="btn" id="modal-cancel-btn">Cancel</button>
           <button class="btn btn-primary" id="modal-save-btn">Save Settings</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- About IDAMS Modal -->
+    <div class="modal" id="about-modal" style="display: none;">
+      <div class="modal-content" style="max-width: 600px; width: 90%;">
+        <div class="modal-header" style="border-bottom: 1px solid rgba(0, 229, 255, 0.15); padding-bottom: 12px; margin-bottom: 15px;">
+          <span class="modal-title" style="color: var(--cyan); text-shadow: 0 0 8px var(--cyan); font-family: var(--font-mono); font-size: 14px; text-transform: uppercase;">📂 Mission Briefing: IDAMS</span>
+          <span class="modal-close" id="close-about-btn">&times;</span>
+        </div>
+        <div class="modal-body" style="font-family: var(--font-body); font-size: 12px; line-height: 1.6; color: var(--text-primary); display: flex; flex-direction: column; gap: 14px;">
+          
+          <p style="margin: 0;">
+            <strong>IDAMS</strong> (<em>Interstellar Datacenter Management System</em>) is an advanced off-grid telemetry orchestrator designed to operate compute nodes situated in extreme environments across the solar system and Earth's oceans.
+          </p>
+
+          <div style="background: rgba(0, 229, 255, 0.04); border: 1px solid rgba(0, 229, 255, 0.12); border-radius: 6px; padding: 12px; font-family: var(--font-mono); font-size: 11px;">
+            <div style="color: var(--cyan); font-weight: bold; margin-bottom: 6px; text-transform: uppercase; letter-spacing: 0.5px;">🌌 Why Off-Grid Compute?</div>
+            Earth's data centers face severe thermal limits and stress terrestrial power grids. IDAMS operates in environments with free, naturally occurring cooling and power:
+            <ul style="margin: 6px 0 0 16px; padding: 0;">
+              <li><strong>Orbital Relays (LEO, Lunar L1, Mars)</strong>: Boundless raw solar exposure in airless space, but vulnerable to solar flares, orbit decay, and orbital debris.</li>
+              <li><strong>Subsea Abyssal Pods (Mariana Hydro Alpha)</strong>: Infinite, natural water-cooling at 8,000m depth, but physically unserviceable by human hands.</li>
+            </ul>
+          </div>
+
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+            <div>
+              <h4 style="color: var(--magenta); font-family: var(--font-mono); margin: 0 0 4px 0; text-transform: uppercase; font-size: 11px;">🤖 AI-ANO Operator</h4>
+              Under critical hazards (e.g. solar storms, collision threats), the integrated **Gemini 3.5 Flash** operator reads telemetry outputs, maps network pathways, and issues structured JSON commands to evacuate workloads before nodes fail.
+            </div>
+            <div>
+              <h4 style="color: var(--orange); font-family: var(--font-mono); margin: 0 0 4px 0; text-transform: uppercase; font-size: 11px;">🔧 3D Sintering Repair</h4>
+              Since satellites and deep-sea capsule chambers cannot be manually visited, every node features a localized 3D printer and robotic assembly arm to print and hot-swap damaged components automatically.
+            </div>
+          </div>
+
+          <div style="border-top: 1px solid rgba(255, 255, 255, 0.1); padding-top: 12px; margin-top: 4px;">
+            <h4 style="color: var(--cyan); font-family: var(--font-mono); margin: 0 0 6px 0; text-transform: uppercase; font-size: 11px; letter-spacing: 0.5px;">🎮 Dashboard Demonstration Guide:</h4>
+            <ol style="margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 4px;">
+              <li><strong>Scale & Map</strong>: Scroll or pinch-zoom directly on the map to inspect satellite coordinate rings. Click any node to open its detailed hardware panel.</li>
+              <li><strong>Manage Blade Grids</strong>: Inside a node's modal console, toggle power on individual server blades in the 4x4 grid to dynamically cap maximum CPU compute capacities.</li>
+              <li><strong>Inject Chaos Monkey</strong>: In the bottom-right panel, click <strong>Trigger</strong> on any hazard event. The AI operator will analyze the logs and initiate packet migration paths.</li>
+              <li><strong>Collision Dodge</strong>: Trigger a <em>Space Debris Threat</em> and click the flashing LEO satellite's <strong>Dodge: Fire Thrusters</strong> button to alter its orbit and dodge the incoming junk.</li>
+            </ol>
+          </div>
+          
         </div>
       </div>
     </div>
